@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 470｜Vermilion Line Sketch: keeps the photograph above and redraws its subject, objects and space as a small vermilion line sketch on a warm beige ground. Wavering freehand contours, broken strokes and short dashes build an oblique three-quarter view, with no shading and a few small solid fills. The ground is a low-chroma warm beige and the line a high-chroma vivid vermilion, with strong figure-ground contrast and a warm, friendly, relaxed feeling. A larger foreground object holds one side and small accents balance the other; the cluster sits in the centre of the lower half, wide margins keep it off the edge, empty space exceeds the drawing, with no decoration or lettering. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-470 or asks for a vermilion line sketch or a warm beige contour cluster from a photo.",
+  "short_description": "朱红速写：上半留着照片，下半用朱红颤线在暖米底上画一小簇速写",
+  "zh-CN": {
+    "name": "朱红速写",
+    "tagline": "上半留着照片，下半用朱红颤线在暖米底上画一小簇速写。",
+    "look": "上半留着原照片，真实的摄影风貌还在，主体、物件和空间都认得出来，这里不加字。下半是暖米色底上的朱红线描速写，把这些收成斜侧透视里的线性大形：线是随手画出的颤线，笔断开、口留着，短划当作速记，形体只靠轮廓立起，不画明暗，只在几处用小块实心平涂点一下。底是低纯的暖米，线是高纯鲜亮的朱红，明度停在中高之间，图和底分得很开，看着温热、亲切、轻松。对角的透视线托着画面，前景靠一边的大物件压住重心，另一边用细小的点缀配重，整组收成一小簇，只占下半中央很小的位置，页边距很宽，不碰画边，空白明显多于图像，空白处不加装饰，画面不配文字。",
+    "traits": [
+      "朱红颤线轮廓",
+      "暖米底与大留白",
+      "断笔和短划速记",
+      "斜侧透视的小簇",
+      "少量实心平涂"
+    ],
+    "good": [
+      "轮廓和空间清楚的小场景：一把扶手椅、一盏落地灯、一辆靠墙的自行车",
+      "能分出前后的日常物件：一杯咖啡和可颂、窗边的一束花、门廊上的一只狗",
+      "背影清楚的人，或门窗明白的小房子"
+    ],
+    "poor": [
+      "要铺满整面、画成全景或一群人的照片，画面只能收成中央一小簇",
+      "想要明暗光影、更多颜色，或把下半画成照片的需求",
+      "想加标题、标注、边框或花边的需求，画面不配文字，空白处不加装饰"
+    ]
+  },
+  "en": {
+    "name": "Vermilion Line Sketch",
+    "tagline": "Turns the lower half into a small vermilion line sketch on a warm beige ground.",
+    "look": "The upper half keeps the photograph: the true photographic look stays, and the subject, objects and space remain recognisable, with no lettering added there. The lower half is a vermilion line sketch on a warm beige ground, those things reduced to linear big shapes in an oblique three-quarter view; the lines are freehand and wavering, strokes break and stay open, and short dashes work as shorthand, so the forms stand by contour alone, with no shading and only a few small solid flat fills. The ground is a low-chroma warm beige and the line a high-chroma vivid vermilion, values sitting from mid to high, with strong figure-ground contrast and a warm, friendly, relaxed feeling. Diagonal perspective lines carry the drawing, a larger foreground object to one side taking the weight and small accents on the other side balancing it; the group gathers into one small cluster in the centre of the lower half, margins stay wide, nothing touches the edge, empty space clearly exceeds the image, nothing decorative sits in the blanks, and there is no lettering.",
+    "traits": [
+      "Vermilion wavering contour",
+      "Warm beige and wide empty ground",
+      "Broken strokes and dash marks",
+      "Small cluster in oblique view",
+      "A few small solid fills"
+    ],
+    "good": [
+      "A small scene with a clear outline and space: an armchair, a floor lamp, a bicycle against a wall",
+      "Everyday things that sit in front of one another: coffee and a croissant, flowers by a window, a dog on a porch",
+      "A person seen from behind, or a small building with a readable door and windows"
+    ],
+    "poor": [
+      "Requests to fill the whole field, draw a panorama or a crowd, since the drawing stays one small cluster in the centre",
+      "Requests for shading, further colours, or a photographic finish in the lower half",
+      "Requests for a title, labels, a frame or ornament, since there is no lettering and nothing decorative in the blanks"
+    ]
+  },
+  "ja": {
+    "name": "朱線スケッチ",
+    "tagline": "下半分を、暖かなベージュ地の小さな朱色の線描にします。",
+    "look": "上半分は元の写真のままです。写真としての見え方が残り、主体と物と空間が判別でき、文字は足しません。下半分は暖かなベージュ地の上の朱色の線描で、それらを斜めの透視による線の大きな形にまとめます。線は手で引いた揺らぎで、途中で切れて先が開き、短い線分が速記のように入り、形は輪郭だけで立ち、陰影はなく、小さな平塗りはところどころだけです。地は彩度の低い暖かなベージュ、線は彩度の高い鮮やかな朱で、明るさは中間から明るめに置かれ、図と地の対比が強く、温かく親しみやすく気楽に見えます。対角の透視が骨格になり、手前の大きな物が片側で重さを取り、反対側の小さな点が釣り合い、全体は下半分の中央に小さく集まります。余白は広く、端には触れず、余白が絵より明らかに多く、飾りはなく、文字もありません。",
+    "traits": [
+      "揺れる朱の輪郭線",
+      "暖色ベージュの広い余白",
+      "途切れ線と短い線分",
+      "斜め透視の小さな塊",
+      "ところどころの平塗り"
+    ],
+    "good": [
+      "輪郭と空間がはっきりした小さな場面：肘掛け椅子、フロアランプ、壁に寄せた自転車",
+      "前後が分かれる日常の物：コーヒーとクロワッサン、窓辺の花、縁側の犬",
+      "後ろ姿がはっきりした人、またはドアと窓が読める小さな家"
+    ],
+    "poor": [
+      "全面を埋めたい、全景や大勢を描きたい場合（絵は中央の小さな一塊のままです）",
+      "陰影、別の色、下半分を写真のように仕上げたい場合",
+      "題、注記、枠、飾りを足したい場合（文字はなく、余白に飾りも置きません）"
+    ]
+  },
+  "ko": {
+    "name": "주홍 선묘",
+    "tagline": "아래쪽을 따뜻한 베이지 바탕 위의 작은 주홍 선묘로 바꿉니다.",
+    "look": "위쪽은 원래 사진입니다. 사진 그대로의 느낌이 남고, 주체와 사물과 공간이 알아보이며, 글자는 넣지 않습니다. 아래쪽은 따뜻한 베이지 바탕 위의 주홍 선묘로, 그것들을 비스듬한 투시의 선형 큰 형태로 줄입니다. 선은 손으로 그린 흔들리는 선이고, 중간에 끊어 끝을 열어 두며, 짧은 획을 속기처럼 넣고, 형태는 윤곽만으로 서며, 명암은 없고, 작은 단색 면은 군데군데만 있습니다. 바탕은 채도 낮은 따뜻한 베이지, 선은 채도 높은 선명한 주홍이며, 밝기는 중간에서 밝게 두고, 그림과 바탕의 대비가 강해서 따뜻하고 다정하고 느긋해 보입니다. 대각선 투시가 뼈대가 되고, 앞의 큰 사물이 한쪽에서 무게를 잡으며, 반대쪽의 작은 점이 균형을 맞추고, 전체가 아래쪽 중앙에 작게 모입니다. 여백은 넓고 가장자리에 닿지 않으며, 빈자리가 그림보다 분명히 많고, 장식은 없으며, 글자도 없습니다.",
+    "traits": [
+      "흔들리는 주홍 윤곽선",
+      "따뜻한 베이지의 넓은 여백",
+      "끊긴 선과 짧은 획",
+      "비스듬한 투시의 작은 덩어리",
+      "군데군데의 작은 단색 면"
+    ],
+    "good": [
+      "윤곽과 공간이 분명한 작은 장면: 안락의자, 플로어 램프, 벽에 기댄 자전거",
+      "앞뒤가 구분되는 일상 물건: 커피와 크루아상, 창가의 꽃, 현관의 개",
+      "뒷모습이 분명한 사람, 또는 문과 창이 읽히는 작은 집"
+    ],
+    "poor": [
+      "화면을 가득 채우거나 전경이나 여러 사람을 그리고 싶은 경우(그림은 중앙의 작은 한 덩어리로 남습니다)",
+      "명암, 다른 색, 또는 아래쪽을 사진처럼 마무리하고 싶은 경우",
+      "제목, 주석, 테두리, 장식을 넣고 싶은 경우(글자는 없고 빈자리에도 장식은 없습니다)"
+    ]
+  },
+  "ar": {
+    "name": "تخطيط زنجفري",
+    "tagline": "يحوّل النصف السفلي إلى تخطيط زنجفري صغير على أرضية بيج دافئة.",
+    "look": "يبقى النصف العلوي الصورة كما التُقطت: مظهر فوتوغرافي حقيقي، يُعرَف فيه العنصر والأشياء والفراغ، ومن دون أي كتابة. يصير النصف السفلي تخطيطاً بالزنجفر على أرضية بيج دافئة، تُختزل فيه العناصر والأشياء وبنية المكان إلى أشكال خطية كبيرة بمنظور مائل. الخطوط مرسومة باليد ومرتجفة، والضربات مقطوعة ومفتوحة الطرف، والشرطات القصيرة علامات اختزال، فيقوم الشكل على المحيط وحده بلا تظليل، مع مساحات صغيرة مصمتة مسطحة في مواضع متفرقة. الأرضية بيج دافئ منخفض التشبع، والخط زنجفر زاهٍ عالي التشبع، بقيم من المتوسطة إلى الفاتحة وتباين قوي بين الشكل والأرض، بإحساس دافئ وأليف ومسترخٍ. يقوم الرسم على منظور قطري، شيء أكبر في المقدمة يمسك الثقل من جانب، ونقاط صغيرة في الجانب المقابل توازنه، وتجتمع المجموعة في عنقود صغير وسط النصف السفلي. الهوامش واسعة، والرسم لا يلمس الحافة، والفراغ أوضح من الرسم، بلا زخرفة وبلا أي كتابة.",
+    "traits": [
+      "خطوط زنجفرية مرتجفة",
+      "أرضية بيج دافئة وفراغ واسع",
+      "ضربات مقطوعة وشرطات قصيرة",
+      "عنقود صغير بمنظور مائل",
+      "لمسات مصمتة صغيرة متفرقة"
+    ],
+    "good": [
+      "مشهد صغير واضح المحيط والفراغ: كرسي بمساند، مصباح أرضي، دراجة ملاصقة لجدار",
+      "أشياء يومية يتقدم بعضها بعضاً: قهوة وكرواسون، زهور عند نافذة، كلب على شرفة",
+      "شخص من الخلف، أو بيت صغير بباب ونوافذ واضحة"
+    ],
+    "poor": [
+      "طلب ملء المساحة كلها أو رسم مشهد واسع أو حشد، إذ يبقى الرسم عنقوداً صغيراً في الوسط",
+      "طلب التظليل أو ألواناً إضافية أو مظهراً فوتوغرافياً في النصف السفلي",
+      "طلب عنوان أو تسميات أو إطار أو زخرفة، إذ لا كتابة ولا زخرفة في الفراغ"
+    ]
+  }
+}

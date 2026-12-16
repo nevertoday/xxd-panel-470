@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 470"
+  short_description: "朱红速写：上半留着照片，下半用朱红颤线在暖米底上画一小簇速写"
+  default_prompt: "Use $xxd-panel-470 to turn my photo into Vermilion Line Sketch artwork."
